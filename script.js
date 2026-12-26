@@ -52,8 +52,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   filterBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      filterBtns.forEach(function (b) { b.classList.remove('active'); });
+      filterBtns.forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
       btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
 
       var filter = btn.getAttribute('data-filter');
       craftItems.forEach(function (item) {
@@ -348,19 +349,55 @@ document.addEventListener('DOMContentLoaded', function () {
 
 const backToTopBtn = document.getElementById('backToTopBtn');
 
-// Show button when scrolled down 300px
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 300) {
-    backToTopBtn.classList.add('show');
-  } else {
-    backToTopBtn.classList.remove('show');
-  }
-});
-
-// Smoothly scroll to top on click
-backToTopBtn.addEventListener('click', () => {
-  window.scrollTo({
-    top: 0,
-    behavior: 'smooth'
+// Case study pages have no such button, so skip this block there
+if (backToTopBtn) {
+  // Show button when scrolled down 300px
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.add('show');
+    } else {
+      backToTopBtn.classList.remove('show');
+    }
   });
-});
+
+  // Smoothly scroll to top on click
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+}
+
+/* Tap a case study screenshot to enlarge it */
+(function () {
+  var shots = document.querySelectorAll('.mo-shot img, .esc-phase-pill img');
+  if (!shots.length || typeof HTMLDialogElement !== 'function') return;
+
+  var box = document.createElement('dialog');
+  box.className = 'mo-lightbox';
+  box.setAttribute('aria-label', 'Enlarged screenshot');
+  box.innerHTML = '<button type="button">Close</button><img alt="">';
+  document.body.appendChild(box);
+  var big = box.querySelector('img');
+
+  box.querySelector('button').addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  box.addEventListener('close', function () { document.body.style.overflow = ''; });
+
+  shots.forEach(function (img) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'mo-zoom';
+    button.setAttribute('aria-label', 'Enlarge screenshot: ' + img.alt);
+    img.parentNode.insertBefore(button, img);
+    button.appendChild(img);
+    button.addEventListener('click', function () {
+      big.src = img.currentSrc || img.src;
+      big.alt = img.alt;
+      document.body.style.overflow = 'hidden';
+      box.showModal();
+      box.scrollTo(0, 0);
+    });
+  });
+})();

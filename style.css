@@ -8,7 +8,7 @@
   --ink-soft:   #4A5568;
   --blue:       #1E56E0;
   --blue-dark:  #123DA6;
-  --teal:       #12897A;
+  --teal:       #0F766A;
   --amber:      #E8A33D;
   --line:       #D8DEE8;
   --line-soft:  #E7EBF1;
@@ -663,8 +663,8 @@ a.case-visual--photo:hover .case-visual-img{ transform: scale(1.015); }
 
 .craft-meta{
   position: absolute; left: 0; right: 0; bottom: 0;
-  padding: 14px 16px;
-  background: linear-gradient(to top, rgba(16,20,28,0.82), transparent);
+  padding: 40px 16px 14px;
+  background: linear-gradient(to top, rgba(16,20,28,.92), rgba(16,20,28,.82) 65%, transparent);
   color: #fff;
   display: flex; flex-direction: column; gap: 2px;
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
@@ -2276,3 +2276,22 @@ a:focus-visible, button:focus-visible{
   opacity: 1;
   visibility: visible;
 }
+
+/* Next case study link */
+.mo-footer-link a.mo-next { margin-left: 12px; }
+@media (max-width: 575.98px) { .mo-footer-link a.mo-next { display: inline-block; margin: 12px 0 0; } }
+
+/* Tap a case study screenshot to enlarge it */
+.mo-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.mo-zoom:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.mo-lightbox { width: 96vw; max-width: 96vw; height: 92vh; max-height: 92vh; padding: 0; border: 0; border-radius: 10px; overflow: auto; }
+.mo-lightbox::backdrop { background: rgba(10, 16, 28, .85); }
+.mo-lightbox img { display: block; width: max(100%, 1100px); height: auto; }
+.mo-lightbox button { position: sticky; top: 10px; left: 10px; z-index: 1; margin: 10px 0 0 10px; padding: 8px 18px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); }
+
+/* Keyboard focus and finger-sized targets */
+.btn-ink:focus-visible { background: var(--ink); color: var(--paper); }
+.btn-ink:focus-visible, .btn-outline-ink:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.mo-back a, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.mo-back { padding-top: 4px; padding-bottom: 4px; }
+.navbar-toggler { min-width: 44px; min-height: 44px; }

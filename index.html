@@ -48,8 +48,8 @@
       <div class="collapse navbar-collapse justify-content-end" id="navMenu">
         <ul class="navbar-nav align-items-lg-center gap-lg-1">
           <li class="nav-item"><a class="nav-link" href="#work">Featured Work</a></li>
-          <li class="nav-item"><a class="nav-link" href="#craft">Visual &amp; Interactive</a></li>
           <li class="nav-item"><a class="nav-link" href="#product-cases">Product Cases</a></li>
+          <li class="nav-item"><a class="nav-link" href="#craft">Visual &amp; Interactive</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
           <li class="nav-item"><a class="nav-link btn-contact" href="#contact">Contact</a></li>
         </ul>
@@ -65,7 +65,7 @@
         <div class="col-lg-9">
           <p class="hero-name reveal">Teo Boon Hock</p>
           <p class="eyebrow reveal"><span class="eyebrow-dot"></span>UI/UX · VISUAL DESIGN · FRONT-END PROTOTYPING — SINGAPORE</p>
-          <h1 class="hero-title reveal">Designing clear, polished digital experiences.</h1>
+          <h1 class="hero-title reveal">Product design for complex aerospace workflows.</h1>
           <p class="hero-lede reveal">
             17+ years in visual and digital design, now focused on product UI/UX. About two of those years are in
             enterprise product design for aerospace MRO; the rest span 3D, VFX, events, graphics and front-end
@@ -152,37 +152,9 @@
         </div>
       </article>
 
-      <!-- FEATURED 02 — EPRS -->
+      <!-- FEATURED 02 — MATERIALS PROVISIONING -->
       <article class="case-study case-study--flip reveal">
         <div class="row g-0 align-items-stretch flex-lg-row-reverse">
-          <div class="col-lg-6 case-visual-col">
-            <a class="case-visual case-visual--photo" href="eprs.html" aria-label="Open EPRS project">
-              <img src="images/frontend/eprs/landing-nda-thumb.png"
-                alt="EPRS Engines Project Request System landing dashboard" class="case-visual-img">
-            </a>
-          </div>
-          <div class="col-lg-6">
-            <div class="case-copy">
-              <span class="case-tag">PRODUCT UI · IMPLEMENTATION</span>
-              <h3 class="case-title">EPRS — Engines Project Request System</h3>
-              <p class="case-role">Figma design + Django &amp; PostgreSQL implementation</p>
-              <p class="case-p">Sole designer on this project. I designed the interface in Figma and also built it as
-                a working internal application in Django and PostgreSQL. It cannot be shared publicly, so the
-                portfolio shows anonymised product screens.</p>
-              <div class="case-tools">
-                <span>Figma</span><span>UI design</span><span>Django</span><span>PostgreSQL</span>
-              </div>
-              <a class="btn-readmore" href="eprs.html">
-                View project screens <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- FEATURED 03 — MATERIALS PROVISIONING -->
-      <article class="case-study reveal">
-        <div class="row g-0 align-items-stretch">
           <div class="col-lg-6 case-visual-col">
             <a class="case-visual case-visual--photo" href="materials-provisioning.html"
               aria-label="Open Materials Provisioning case study">
@@ -210,9 +182,9 @@
         </div>
       </article>
 
-      <!-- FEATURED 04 — SALES PIPELINE -->
-      <article class="case-study case-study--flip reveal">
-        <div class="row g-0 align-items-stretch flex-lg-row-reverse">
+      <!-- FEATURED 03 — SALES PIPELINE -->
+      <article class="case-study reveal">
+        <div class="row g-0 align-items-stretch">
           <div class="col-lg-6 case-visual-col">
             <a class="case-visual case-visual--dark case-visual--photo" href="sales-pipeline.html"
               aria-label="Open Sales Pipeline case study">
@@ -234,6 +206,34 @@
               </div>
               <a class="btn-readmore" href="sales-pipeline.html">
                 Read full case study <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- FEATURED 04 — EPRS -->
+      <article class="case-study case-study--flip reveal">
+        <div class="row g-0 align-items-stretch flex-lg-row-reverse">
+          <div class="col-lg-6 case-visual-col">
+            <a class="case-visual case-visual--photo" href="eprs.html" aria-label="Open EPRS project">
+              <img src="images/frontend/eprs/landing-nda-thumb.png"
+                alt="EPRS Engines Project Request System landing dashboard" class="case-visual-img">
+            </a>
+          </div>
+          <div class="col-lg-6">
+            <div class="case-copy">
+              <span class="case-tag">PRODUCT UI · IMPLEMENTATION</span>
+              <h3 class="case-title">EPRS — Engines Project Request System</h3>
+              <p class="case-role">Figma design + Django &amp; PostgreSQL implementation</p>
+              <p class="case-p">Sole designer on this project. I designed the interface in Figma and also built it as
+                a working internal application in Django and PostgreSQL. It cannot be shared publicly, so the
+                portfolio shows anonymised product screens.</p>
+              <div class="case-tools">
+                <span>Figma</span><span>UI design</span><span>Django</span><span>PostgreSQL</span>
+              </div>
+              <a class="btn-readmore" href="eprs.html">
+                View project screens <i class="bi bi-arrow-right"></i>
               </a>
             </div>
           </div>
@@ -310,11 +310,11 @@
           not a separate past career, but craft that continues to shape how I approach digital products.</p>
       </div>
 
-      <div class="craft-filters reveal" role="tablist" aria-label="Filter visual and interactive work">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Interactive / Front-End</button>
-        <button class="filter-btn" data-filter="visual">Visual Design</button>
-        <button class="filter-btn" data-filter="motion">Motion / 3D</button>
+      <div class="craft-filters reveal" role="group" aria-label="Filter visual and interactive work">
+        <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="web">Interactive / Front-End</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="visual">Visual Design</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="motion">Motion / 3D</button>
       </div>
 
       <div class="craft-grid reveal" id="craftGrid">
@@ -584,15 +584,15 @@
             walkthroughs — helping stakeholders sign off on a layout before a single booth was built.</p>
           <div class="gallery-stack">
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_01.jpg" class="img-fluid">
+              <img alt="Image 1 of 3 — full booth area overview" loading="lazy" src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_01.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Image 1 of 3 — full booth area overview</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_02.jpg" class="img-fluid">
+              <img alt="Image 2 of 3 — left entrance &amp; discussion area" loading="lazy" src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_02.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Image 2 of 3 — left entrance &amp; discussion area</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_03.jpg" class="img-fluid">
+              <img alt="Image 3 of 3 — back of booth area" loading="lazy" src="images/visual-motion/events/smarthome/FCA_SmartHome_floorplan_V1_03.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Image 3 of 3 — back of booth area</figcaption>
             </figure>
           </div>
@@ -617,19 +617,19 @@
           <p class="gallery-intro">Photorealistic product visualisation work — conceptualisation before fabrication.</p>
           <div class="gallery-stack">
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/wine/FCA_floorplan_V2_04.png" class="img-fluid">
+              <img alt="Image 1 of 4 — overview event floorplan" loading="lazy" src="images/visual-motion/events/wine/FCA_floorplan_V2_04.png" class="img-fluid">
               <figcaption class="gallery-caption">Image 1 of 4 — overview event floorplan</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/wine/FCA_floorplan_V2_01.png" class="img-fluid">
+              <img alt="Image 2 of 4 — closeup of a floor space" loading="lazy" src="images/visual-motion/events/wine/FCA_floorplan_V2_01.png" class="img-fluid">
               <figcaption class="gallery-caption">Image 2 of 4 — closeup of a floor space</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/visual-motion/events/wine/FCA_floorplan_V2_05.png" class="img-fluid">
+              <img alt="Image 3 of 4 — closeup of a display area" loading="lazy" src="images/visual-motion/events/wine/FCA_floorplan_V2_05.png" class="img-fluid">
               <figcaption class="gallery-caption">Image 3 of 4 — closeup of a display area</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <div class="imgBkg"><img src="images/visual-motion/events/wine/FCA_Wine_V1_01.jpg" class="img-fluid"
+              <div class="imgBkg"><img alt="Image 4 of 4 — product detail" loading="lazy" src="images/visual-motion/events/wine/FCA_Wine_V1_01.jpg" class="img-fluid"
                   style="width: 100%; max-width: 400px;">
               </div>
               <figcaption class="gallery-caption">Image 4 of 4 — product detail</figcaption>
@@ -657,7 +657,7 @@
             key visuals and supporting layout variations.</p>
           <div class="gallery-stack">
             <figure class="gallery-figure">
-              <img src="images/brand-campaign/powersavings/powersavings_Page_1.jpg"
+              <img loading="lazy" src="images/brand-campaign/powersavings/powersavings_Page_1.jpg"
                 alt="Powerup campaign key visual with product and tagline" class="gallery-image img-fluid">
               <figcaption class="gallery-caption">Image 1 of 1 — desktop and mobile layouts</figcaption>
             </figure>
@@ -683,22 +683,22 @@
             key visuals and supporting layout variations.</p>
           <div class="gallery-stack">
             <figure class="gallery-figure">
-              <img src="images/brand-campaign/fivesta/geneco-fiesta_Page_03.jpg"
+              <img loading="lazy" src="images/brand-campaign/fivesta/geneco-fiesta_Page_03.jpg"
                 alt="Geneco FiveSta campaign key visual with product and tagline" class="gallery-image img-fluid">
               <figcaption class="gallery-caption">Image 1 of 4 — social media assets</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/brand-campaign/fivesta/geneco-fiesta_Page_09.jpg"
+              <img loading="lazy" src="images/brand-campaign/fivesta/geneco-fiesta_Page_09.jpg"
                 alt="Geneco FiveSta supporting collateral" class="gallery-image img-fluid">
               <figcaption class="gallery-caption">Image 2 of 4 — supporting collateral</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/brand-campaign/fivesta/geneco-fiesta_Page_10.jpg"
+              <img loading="lazy" src="images/brand-campaign/fivesta/geneco-fiesta_Page_10.jpg"
                 alt="Geneco FiveSta supporting collateral" class="gallery-image img-fluid">
               <figcaption class="gallery-caption">Image 3 of 4 — supporting collateral</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/brand-campaign/fivesta/geneco-fiesta_Page_08.jpg"
+              <img loading="lazy" src="images/brand-campaign/fivesta/geneco-fiesta_Page_08.jpg"
                 alt="Geneco FiveSta supporting collateral" class="gallery-image img-fluid">
               <figcaption class="gallery-caption">Image 4 of 4 — supporting collateral</figcaption>
             </figure>
@@ -724,7 +724,7 @@
           <div class="gallery-stack">
             <figure class="gallery-figure">
               <div class="imgBkg gap-3 d-flex flex-wrap justify-content-center align-items-center">
-                <img src="images/frontend/durianBingo.gif" style="max-height: 600px;"
+                <img loading="lazy" src="images/frontend/durianBingo.gif" style="max-height: 600px;"
                   alt="Durian Bingo bingo number grid with latest numbers strip and employee ID panel"
                   class="gallery-image">
                 <video autoplay loop muted playsinline class="gallery-video" style="max-height: 600px;">
@@ -754,23 +754,23 @@
             delegates from over 40 countries.</p>
           <div class="gallery-stack">
             <figure class="gallery-figure">
-              <img src="images/frontend/nus-toxinology/screen-landing.jpg" class="img-fluid">
+              <img alt="Screen 1 of 5 — landing page" loading="lazy" src="images/frontend/nus-toxinology/screen-landing.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Screen 1 of 5 — landing page</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/frontend/nus-toxinology/screen-speakers.jpg" class="img-fluid">
+              <img alt="Screen 2 of 5 — speaker directory" loading="lazy" src="images/frontend/nus-toxinology/screen-speakers.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Screen 2 of 5 — speaker directory</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/frontend/nus-toxinology/screen-program-schedule.jpg" class="img-fluid">
+              <img alt="Screen 3 of 5 — programme schedule" loading="lazy" src="images/frontend/nus-toxinology/screen-program-schedule.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Screen 3 of 5 — programme schedule</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/frontend/nus-toxinology/screen-venue-map.jpg" class="img-fluid">
+              <img alt="Screen 4 of 5 — venue map" loading="lazy" src="images/frontend/nus-toxinology/screen-venue-map.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Screen 4 of 5 — venue map</figcaption>
             </figure>
             <figure class="gallery-figure">
-              <img src="images/frontend/nus-toxinology/screen-footer.jpg" class="img-fluid">
+              <img alt="Screen 5 of 5 — footer" loading="lazy" src="images/frontend/nus-toxinology/screen-footer.jpg" class="img-fluid">
               <figcaption class="gallery-caption">Screen 5 of 5 — footer</figcaption>
             </figure>
           </div>
