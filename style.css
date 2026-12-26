@@ -726,6 +726,7 @@ a.case-visual--photo:hover .case-visual-img{ transform: scale(1.015); }
 }
 .tl-org{ font-size: .88rem; color: var(--teal); font-weight: 500; margin-bottom: 8px; }
 .tl-desc{ color: var(--ink-soft); font-size: .93rem; max-width: 62ch; margin-bottom: 0; }
+.tl-note{ color: var(--ink-soft); font-size: .8rem; margin-bottom: 0; }
 
 .edu-row{
   display: grid;
