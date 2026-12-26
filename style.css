@@ -799,7 +799,7 @@ a:focus-visible, button:focus-visible{
 }
 
 /* ============================================
-   EMBEDDED CASE STUDY MODALS (Engine Stream / Sales Pipeline)
+   EMBEDDED CASE STUDY MODALS (Subcontract Approval / Sales Pipeline)
    Adapted from standalone case-study documents — accent + type
    retinted to the site token system, structure left intact.
    ============================================ */
@@ -1753,7 +1753,7 @@ a:focus-visible, button:focus-visible{
 
 /* ============================================
    SHARED CASE-STUDY MODAL SYSTEM
-   Keeps Engine Stream, Sales, Provisioning and
+   Keeps Subcontract Approval, Sales, Provisioning and
    Materials Ops visually consistent.
    ============================================ */
 .case-doc{
