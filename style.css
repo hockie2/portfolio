@@ -152,7 +152,8 @@ a{ color: inherit; text-decoration: none; }
   line-height: 1.06;
   letter-spacing: -.02em;
   margin-bottom: 26px;
-  max-width: 18ch;
+  max-width: 22ch;
+  text-wrap: balance;
 }
 .hero-lede{
   font-size: 1.13rem;
